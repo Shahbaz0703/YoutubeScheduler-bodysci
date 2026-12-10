@@ -1,6 +1,6 @@
 window.SCHEDULE_DATA = {
   "enabled": true,
-  "startDate": "2026-09-05",
+  "startDate": "2026-12-11",
   "videosPerDay": 2,
   "uploadTimes": [
     "06:00",
