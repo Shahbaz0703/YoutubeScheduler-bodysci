@@ -1,5 +1,5 @@
 {
-  "nextVideoIndex": 121,
+  "nextVideoIndex": 122,
   "uploadedVideos": [
     "Video_001.mp4",
     "Video_002.mp4",
@@ -121,6 +121,7 @@
     "Video_118.mp4",
     "Video_119.mp4",
     "Video_120.mp4",
-    "Video_121.mp4"
+    "Video_121.mp4",
+    "Video_122.mp4"
   ]
 }
